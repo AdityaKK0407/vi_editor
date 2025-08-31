@@ -13,7 +13,8 @@
 # About
 
 This is a desktop application on the popular Linux text editor VI.
-It is written in python using the Tkinter module. It is a clone containing a fraction of the commands in the original version
+It is written in python using the Tkinter module.
+It is a clone containing some of the popular commands of vi editor.
 
 # How to Run
 
@@ -99,7 +100,8 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 # Feedback and Contributions
 
-I’ve worked to include all the essential features and make the text editor as proper as possible.  
+I’ve worked to include most of the essential features and make the text editor as complete as possible.
+There are some commands not implemented.
 If you spot bugs, have suggestions for improvements, or want to request new features, please share your feedback.
 
 You can contribute by opening an issue or joining the discussions.  
