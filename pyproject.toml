@@ -15,8 +15,8 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/AdityaKK0407/vi-editor"
-Source = "https://github.com/AdityaKK0407/vi-editor"
+Homepage = "https://github.com/AdityaKK0407/vi_editor"
+Source = "https://github.com/AdityaKK0407/vi_editor"
 
 [project.scripts]
 vi_editor = "vi_editor.main:run"
